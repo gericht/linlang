@@ -1,0 +1,77 @@
+/* 共通スタイル */
+
+:root {
+    --bg-color: #fffaf5;
+    --text-color: #222;
+    --accent-color: #6b4f3b;
+    --border-color: #d9cfc4;
+}
+
+body {
+    font-family: "Noto Sans JP", "Hiragino Sans", "Helvetica Neue", Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: var(--accent-color);
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    letter-spacing: 0.05em;
+    margin: 0;
+}
+
+main {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1.5rem 3rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid var(--border-color);
+}
+
+h2 {
+    color: var(--accent-color);
+    border-left: 4px solid var(--accent-color);
+    padding-left: 0.6rem;
+    margin-top: 2rem;
+}
+
+p {
+    margin: 1rem 0;
+}
+
+footer {
+    text-align: center;
+    color: #777;
+    font-size: 0.9rem;
+    padding: 2rem 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.nav-links {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.nav-links a {
+    color: var(--accent-color);
+    text-decoration: none;
+    margin: 0 1rem;
+    font-weight: 500;
+    border-bottom: 1px solid transparent;
+    transition: all 0.2s;
+}
+
+.nav-links a:hover {
+    border-bottom: 1px solid var(--accent-color);
+}
